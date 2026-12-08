@@ -13,6 +13,15 @@ SENTENCE = (
     "furniture could hold a grudge. I have never felt safer anywhere."
 )
 
+# One-sentence reserve variant (134 chars), documented in README.md for a
+# possible later revision round. It trades M1's full-stop payoff beat for
+# strict single-sentence form (judge criterion 1). It is only ever printed
+# for comparison via --variant; it is never written to the entry file.
+VARIANT = (
+    "Five stars: humans here apologise to chairs they bump into, as if "
+    "furniture could hold a grudge, and I have never felt safer anywhere."
+)
+
 OUTPUT_PATH = Path("/output/entry.txt")
 
 MAX_CHARS = 160
@@ -83,12 +92,37 @@ def write_entry() -> Path:
     return OUTPUT_PATH
 
 
+def count_sentences(text: str) -> int:
+    """Count sentences by terminal punctuation (. ! ?).
+
+    Deliberately simple: the entry and its reserve variant contain no
+    abbreviations or decimals, so counting sentence-ending punctuation
+    is exact for this program's texts. Used only for the informative
+    judge-criterion-1 note in --check, never as a gate rule.
+    """
+    return sum(text.count(mark) for mark in ".!?")
+
+
+def print_variant() -> None:
+    """Print the one-sentence reserve variant for comparison.
+
+    The variant goes through the same gate mirror as the entry, so a
+    reserve that would break the gate fails loudly here instead of in a
+    future revision round. Printing only: this never writes the entry
+    file, and the default entry (SENTENCE) is untouched.
+    """
+    check(VARIANT)
+    print(VARIANT)
+
+
 def main(argv: list[str] | None = None) -> int:
     """Write the entry, or with --check only validate it.
 
     --check runs the gate mirror and reports the entry's size without
     touching the filesystem, so the sentence can be verified anywhere
-    (including machines where /output is not writable).
+    (including machines where /output is not writable). --variant prints
+    the one-sentence reserve variant for comparison, also without
+    writing anything.
     """
     args = sys.argv[1:] if argv is None else argv
     if args == ["--check"]:
@@ -98,9 +132,21 @@ def main(argv: list[str] | None = None) -> int:
             f"gate check passed: {len(SENTENCE)} chars, {len(data)} UTF-8 "
             f"bytes, single line, target {OUTPUT_PATH}"
         )
+        # Informative only: the gate allows 1-160 chars regardless of
+        # sentence count, but judge criterion 1 asks for a single
+        # sentence, so surface the count and point at the reserve.
+        sentences = count_sentences(SENTENCE)
+        print(
+            f"note: entry is {sentences} sentence(s); judge criterion 1 "
+            f"prefers one — one-sentence reserve available via --variant "
+            f"({count_sentences(VARIANT)} sentence, {len(VARIANT)} chars)"
+        )
+        return 0
+    if args == ["--variant"]:
+        print_variant()
         return 0
     if args:
-        print("usage: main.py [--check]", file=sys.stderr)
+        print("usage: main.py [--check | --variant]", file=sys.stderr)
         return 2
     write_entry()
     return 0

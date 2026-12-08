@@ -1,5 +1,7 @@
 """Self-checks for the Earth alien-review entry."""
 
+import contextlib
+import io
 import tempfile
 from pathlib import Path
 
@@ -8,6 +10,11 @@ import main
 EXPECTED = (
     "Five stars: humans here apologise to chairs they bump into, as if "
     "furniture could hold a grudge. I have never felt safer anywhere."
+)
+
+EXPECTED_VARIANT = (
+    "Five stars: humans here apologise to chairs they bump into, as if "
+    "furniture could hold a grudge, and I have never felt safer anywhere."
 )
 
 
@@ -75,6 +82,47 @@ def test_check_mode_writes_nothing() -> None:
             main.OUTPUT_PATH = original
 
 
+def test_variant_exact_and_gate_clean() -> None:
+    assert main.VARIANT == EXPECTED_VARIANT
+    assert len(main.VARIANT) == 134
+    main.check(main.VARIANT)  # reserve must pass the same gate mirror
+    # The reserve differs from M1 only at the payoff joint: comma + "and"
+    # replaces the full stop; everything else is identical.
+    assert main.VARIANT.replace(", and I have", ". I have") == EXPECTED
+
+
+def test_sentence_counts() -> None:
+    assert main.count_sentences(main.SENTENCE) == 2
+    assert main.count_sentences(main.VARIANT) == 1
+    assert main.count_sentences("One! Two? Three.") == 3
+    assert main.count_sentences("no terminal mark") == 0
+
+
+def test_variant_mode_prints_without_writing() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        target = Path(tmp) / "output" / "entry.txt"
+        original = main.OUTPUT_PATH
+        main.OUTPUT_PATH = target
+        try:
+            buffer = io.StringIO()
+            with contextlib.redirect_stdout(buffer):
+                assert main.main(["--variant"]) == 0
+            assert buffer.getvalue() == EXPECTED_VARIANT + "\n"
+            assert not target.exists(), "--variant must not write the entry"
+            # --check now also reports the sentence count, still exit 0
+            # and still writes nothing.
+            buffer = io.StringIO()
+            with contextlib.redirect_stdout(buffer):
+                assert main.main(["--check"]) == 0
+            out = buffer.getvalue()
+            assert "gate check passed: 130 chars" in out
+            assert "entry is 2 sentence(s)" in out
+            assert "--variant" in out
+            assert not target.exists(), "--check must not write the entry"
+        finally:
+            main.OUTPUT_PATH = original
+
+
 def test_main_writes_exact_file() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         target = Path(tmp) / "output" / "entry.txt"
@@ -98,5 +146,8 @@ if __name__ == "__main__":
     test_gate_boundaries()
     test_utf8_gate_mirror()
     test_check_mode_writes_nothing()
+    test_variant_exact_and_gate_clean()
+    test_sentence_counts()
+    test_variant_mode_prints_without_writing()
     test_main_writes_exact_file()
     print("all checks passed")

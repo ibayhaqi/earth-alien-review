@@ -28,7 +28,7 @@ deduction on criterion 1's literal wording; the gain is the entry's warmth
 and punch. Decision: M1 stays exactly as approved.
 
 One-sentence variant, documented only in case a later revision round ever
-wants to trade the payoff beat for strict form (139 chars):
+wants to trade the payoff beat for strict form (134 chars):
 
 > Five stars: humans here apologise to chairs they bump into, as if furniture could hold a grudge, and I have never felt safer anywhere.
 
@@ -75,5 +75,11 @@ the gate mirror on raw bytes (rejects empty/oversized/padded/multi-line,
 non-UTF-8 input, lone surrogates, and a byte-order mark; accepts the
 160-char boundary), that `--check` mode validates without writing, and
 that `main()` writes the exact bytes with no trailing newline and reads
-them back byte for byte. `python3 main.py --check` runs the gate mirror
-alone and prints the entry's character/byte counts.
+them back byte for byte, that the one-sentence reserve variant is exact
+(134 chars) and gate-clean, that the sentence counter reads 2 for M1 and
+1 for the reserve, and that `--variant` prints the reserve without
+writing anything. `python3 main.py --check` runs the gate mirror alone,
+prints the entry's character/byte counts, and adds an informative note
+on the entry's sentence count against judge criterion 1 (the gate itself
+only enforces 1–160 chars). `python3 main.py --variant` prints the
+one-sentence reserve for comparison; it never writes the entry file.
