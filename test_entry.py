@@ -123,6 +123,16 @@ def test_variant_mode_prints_without_writing() -> None:
             main.OUTPUT_PATH = original
 
 
+def test_license_present() -> None:
+    # The submission checks require an OSI-approved license GitHub can
+    # detect; guard the root LICENSE so it cannot silently regress.
+    license_path = Path(__file__).resolve().parent / "LICENSE"
+    text = license_path.read_text(encoding="utf-8")
+    assert "SPDX-License-Identifier: MIT" in text
+    assert "MIT License" in text
+    assert "Permission is hereby granted, free of charge" in text
+
+
 def test_main_writes_exact_file() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         target = Path(tmp) / "output" / "entry.txt"
@@ -149,5 +159,6 @@ if __name__ == "__main__":
     test_variant_exact_and_gate_clean()
     test_sentence_counts()
     test_variant_mode_prints_without_writing()
+    test_license_present()
     test_main_writes_exact_file()
     print("all checks passed")
