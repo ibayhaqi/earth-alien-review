@@ -1,6 +1,10 @@
 # Earth, Reviewed by a Polite Alien — entry
 
-make.fun bounty: https://make.fun/bounty/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3
+[![make.fun · u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3](https://make.fun/badge/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3.svg)](https://make.fun/bounty/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3)
+[![rank](https://make.fun/badge/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3/ibayhaqi/earth-alien-review/rank.svg)](https://make.fun/bounty/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3)
+[![reward](https://make.fun/badge/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3/ibayhaqi/earth-alien-review/reward.svg)](https://make.fun/bounty/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3)
+
+make.fun bounty: [Earth, Reviewed by a Polite Alien](https://make.fun/bounty/u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3)
 
 `main.py` writes the entry sentence to `/output/entry.txt` (the program/v1
 harness gate path; gate = UTF-8 text of 1–160 characters, not whitespace only),
