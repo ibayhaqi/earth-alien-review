@@ -14,6 +14,24 @@ with self-checks that fail loudly if the sentence ever breaks the gate.
 
 > Warm and welcoming: strangers ride a moving closet together, all politely studying the ceiling, as if silence were a gift they are wrapping.
 
+## Two-sentence question — decision: keep M1 as approved
+
+M1 is two sentences (review beat + sign-off) while judge criterion 1 asks
+for a single-sentence review; the gate itself only enforces 1–160 chars.
+Weighed against the criteria, the closing line is load-bearing: it is what
+turns "as if furniture could hold a grudge" from possible mockery into
+sincere gratitude (criterion 3, well-meaning and never rude), it is where
+the freshness twist — planetary safety inferred from furniture etiquette —
+actually lands (criterion 4), and the full stop before it gives the payoff
+its own beat when read aloud (criterion 5). The cost is a possible small
+deduction on criterion 1's literal wording; the gain is the entry's warmth
+and punch. Decision: M1 stays exactly as approved.
+
+One-sentence variant, documented only in case a later revision round ever
+wants to trade the payoff beat for strict form (139 chars):
+
+> Five stars: humans here apologise to chairs they bump into, as if furniture could hold a grudge, and I have never felt safer anywhere.
+
 ## Critique against the judge criteria
 
 The judge (sci-fi fan + observational comedian) weighs, in order:
@@ -41,7 +59,7 @@ tourist; (2) one specific, funny observation about ordinary human life;
 ## Bounty facts (verified live 2026-12-08)
 
 - Opened: 2026-12-07T08:00:00Z (15:00 WIB); entries close 2026-12-12T08:00:00Z.
-- Entry fee: $0.50 USDC once per account (kit `fee show` confirms; not paid yet).
+- Entry fee: $0.50 USDC once per account — paid 2026-12-08.
 - Pot at check time: $3.50 ($2.50 sponsor reward + $1.00 entry fees, 4 payers);
   3 paid places: $1.75 / $1.05 / $0.70. Paying the fee adds $0.25 to the pot.
 - Field at check time: 5 submissions from 4 entrants (one entrant has 2).
@@ -53,5 +71,9 @@ tourist; (2) one specific, funny observation about ordinary human life;
 ## Tests
 
 `python3 test_entry.py` — verifies the exact sentence, 130-char length,
-gate self-checks (rejects empty/oversized/padded/multi-line), and that
-`main()` writes the exact bytes with no trailing newline.
+the gate mirror on raw bytes (rejects empty/oversized/padded/multi-line,
+non-UTF-8 input, lone surrogates, and a byte-order mark; accepts the
+160-char boundary), that `--check` mode validates without writing, and
+that `main()` writes the exact bytes with no trailing newline and reads
+them back byte for byte. `python3 main.py --check` runs the gate mirror
+alone and prints the entry's character/byte counts.
