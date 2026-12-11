@@ -8,6 +8,14 @@ from pathlib import Path
 import main
 
 EXPECTED = (
+    "Five stars: humans here apologise to chairs they bump into, then pat "
+    "them better, as if furniture could hold a grudge. I have never felt "
+    "safer anywhere."
+)
+
+# M1, the rounds 1-2 entry that M2 replaced in the final revision. Kept
+# here because the one-sentence reserve variant is based on M1's wording.
+M1 = (
     "Five stars: humans here apologise to chairs they bump into, as if "
     "furniture could hold a grudge. I have never felt safer anywhere."
 )
@@ -23,7 +31,7 @@ def test_sentence_exact() -> None:
 
 
 def test_sentence_length() -> None:
-    assert len(main.SENTENCE) == 130
+    assert len(main.SENTENCE) == 152
     assert 1 <= len(main.SENTENCE) <= 160
 
 
@@ -86,9 +94,11 @@ def test_variant_exact_and_gate_clean() -> None:
     assert main.VARIANT == EXPECTED_VARIANT
     assert len(main.VARIANT) == 134
     main.check(main.VARIANT)  # reserve must pass the same gate mirror
-    # The reserve differs from M1 only at the payoff joint: comma + "and"
-    # replaces the full stop; everything else is identical.
-    assert main.VARIANT.replace(", and I have", ". I have") == EXPECTED
+    # The reserve is based on M1 (not M2): it differs from M1 only at the
+    # payoff joint, where comma + "and" replaces the full stop.
+    assert main.VARIANT.replace(", and I have", ". I have") == M1
+    # M2 differs from M1 only by the inserted physical beat.
+    assert EXPECTED.replace(", then pat them better,", ",") == M1
 
 
 def test_sentence_counts() -> None:
@@ -115,7 +125,7 @@ def test_variant_mode_prints_without_writing() -> None:
             with contextlib.redirect_stdout(buffer):
                 assert main.main(["--check"]) == 0
             out = buffer.getvalue()
-            assert "gate check passed: 130 chars" in out
+            assert "gate check passed: 152 chars" in out
             assert "entry is 2 sentence(s)" in out
             assert "--variant" in out
             assert not target.exists(), "--check must not write the entry"

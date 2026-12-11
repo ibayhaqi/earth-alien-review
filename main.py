@@ -8,14 +8,23 @@ The gate requires UTF-8 text of 1 to 160 characters, not only whitespace.
 from pathlib import Path
 import sys
 
+# Final revision (M2, 152 chars). M1 ("...apologise to chairs they bump
+# into, as if furniture could hold a grudge...", 130 chars) finished
+# round 2 in 4th of 8 (score 518924), one place below the paid places.
+# M2 keeps M1's frame, grudge line, and closing payoff, and adds one
+# physical beat — "then pat them better" — so the alien reports not
+# just an apology to the chair but a soothing pat, strengthening the
+# specific-observation and freshness criteria without a new sentence.
 SENTENCE = (
-    "Five stars: humans here apologise to chairs they bump into, as if "
-    "furniture could hold a grudge. I have never felt safer anywhere."
+    "Five stars: humans here apologise to chairs they bump into, then pat "
+    "them better, as if furniture could hold a grudge. I have never felt "
+    "safer anywhere."
 )
 
 # One-sentence reserve variant (134 chars), documented in README.md for a
-# possible later revision round. It trades M1's full-stop payoff beat for
-# strict single-sentence form (judge criterion 1). It is only ever printed
+# possible later revision round. It trades the entry's full-stop payoff
+# beat for strict single-sentence form (judge criterion 1); note it is
+# based on M1's wording (no "pat them better"). It is only ever printed
 # for comparison via --variant; it is never written to the entry file.
 VARIANT = (
     "Five stars: humans here apologise to chairs they bump into, as if "
