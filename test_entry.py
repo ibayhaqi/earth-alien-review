@@ -8,13 +8,21 @@ from pathlib import Path
 import main
 
 EXPECTED = (
+    "Five stars: humans apologise to chairs they bump into, then pat "
+    "them better, as if chairs could hold grudges and tell the others; "
+    "I now apologise to my ship."
+)
+
+# M2, the incumbent E1a replaced for the final (Sat 12 Dec 2026
+# 15:00 WIB) after round 2 finished 4th of 8 (518924).
+M2 = (
     "Five stars: humans here apologise to chairs they bump into, then pat "
     "them better, as if furniture could hold a grudge. I have never felt "
     "safer anywhere."
 )
 
-# M1, the rounds 1-2 entry that M2 replaced in the final revision. Kept
-# here because the one-sentence reserve variant is based on M1's wording.
+# M1, the rounds 1-2 entry. Kept here because the one-sentence
+# reserve variant is based on M1's wording.
 M1 = (
     "Five stars: humans here apologise to chairs they bump into, as if "
     "furniture could hold a grudge. I have never felt safer anywhere."
@@ -31,7 +39,8 @@ def test_sentence_exact() -> None:
 
 
 def test_sentence_length() -> None:
-    assert len(main.SENTENCE) == 152
+    assert len(main.SENTENCE) == 157
+    assert len(EXPECTED) == 157
     assert 1 <= len(main.SENTENCE) <= 160
 
 
@@ -97,12 +106,19 @@ def test_variant_exact_and_gate_clean() -> None:
     # The reserve is based on M1 (not M2): it differs from M1 only at the
     # payoff joint, where comma + "and" replaces the full stop.
     assert main.VARIANT.replace(", and I have", ". I have") == M1
-    # M2 differs from M1 only by the inserted physical beat.
-    assert EXPECTED.replace(", then pat them better,", ",") == M1
+    # M2 differed from M1 only by the inserted physical beat.
+    assert M2.replace(", then pat them better,", ",") == M1
+    # E1a keeps that pat beat and adds the grudges-tell-others
+    # escalation plus the alien's conversion closing.
+    assert "then pat them better" in EXPECTED
+    assert "hold grudges and tell the others" in EXPECTED
+    assert EXPECTED.endswith("I now apologise to my ship.")
 
 
 def test_sentence_counts() -> None:
-    assert main.count_sentences(main.SENTENCE) == 2
+    # E1a is a single sentence (semicolon joint), unlike two-sentence M2.
+    assert main.count_sentences(main.SENTENCE) == 1
+    assert main.count_sentences(M2) == 2
     assert main.count_sentences(main.VARIANT) == 1
     assert main.count_sentences("One! Two? Three.") == 3
     assert main.count_sentences("no terminal mark") == 0
@@ -125,8 +141,8 @@ def test_variant_mode_prints_without_writing() -> None:
             with contextlib.redirect_stdout(buffer):
                 assert main.main(["--check"]) == 0
             out = buffer.getvalue()
-            assert "gate check passed: 152 chars" in out
-            assert "entry is 2 sentence(s)" in out
+            assert "gate check passed: 157 chars" in out
+            assert "entry is 1 sentence(s)" in out
             assert "--variant" in out
             assert not target.exists(), "--check must not write the entry"
         finally:

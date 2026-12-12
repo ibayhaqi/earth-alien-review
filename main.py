@@ -8,17 +8,21 @@ The gate requires UTF-8 text of 1 to 160 characters, not only whitespace.
 from pathlib import Path
 import sys
 
-# Final revision (M2, 152 chars). M1 ("...apologise to chairs they bump
-# into, as if furniture could hold a grudge...", 130 chars) finished
-# round 2 in 4th of 8 (score 518924), one place below the paid places.
-# M2 keeps M1's frame, grudge line, and closing payoff, and adds one
-# physical beat — "then pat them better" — so the alien reports not
-# just an apology to the chair but a soothing pat, strengthening the
-# specific-observation and freshness criteria without a new sentence.
+# Final revision (E1a, 157 chars), approved by Imam on 11 Dec 2026
+# 20:54 WIB for the final on Sat 12 Dec 2026 15:00 WIB. The earlier
+# line finished round 2 in 4th of 8 (score 518924), one place below
+# the 3 paid places. E1a keeps the proven core — apologising to a
+# bumped chair, then patting it better — and escalates the stakes:
+# chairs might hold grudges and tell the other chairs, and the alien
+# has been converted by the habit, now apologising to its own ship.
+# That concrete consequence (a changed behaviour, not just a feeling
+# of safety) is the stronger closing beat, and the semicolon keeps
+# the whole review to a single sentence. The longer E1 draft (189
+# chars) was rejected because it breaks the 160-char gate.
 SENTENCE = (
-    "Five stars: humans here apologise to chairs they bump into, then pat "
-    "them better, as if furniture could hold a grudge. I have never felt "
-    "safer anywhere."
+    "Five stars: humans apologise to chairs they bump into, then pat "
+    "them better, as if chairs could hold grudges and tell the others; "
+    "I now apologise to my ship."
 )
 
 # One-sentence reserve variant (134 chars), documented in README.md for a

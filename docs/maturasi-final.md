@@ -1,66 +1,93 @@
-# Maturasi final — pasca-ronde 2, 11 Des 2026
+# Maturasi final — Earth, Reviewed by a Polite Alien (E1a)
 
-## Hasil ronde 2
+Sabtu 12 Desember 2026 pagi, menjelang final pukul 15:00 WIB hari ini.
 
-Entry M1: peringkat 4 dari 8, skor 518924 (ronde 1: peringkat 2 dari 5,
-skor 591252). Di luar 3 tempat berbayar dengan selisih tipis dari
-peringkat 3.
+## Entry final (E1a, teks persis)
 
-Tetangga di atas kita:
-- @hazel-harbor-63 — 733446
-- @lufiaq — 685639 (zucchini "Free")
-- @hamsyh — 566480 (lawn harvest)
+"Five stars: humans apologise to chairs they bump into, then pat them better, as if chairs could hold grudges and tell the others; I now apologise to my ship."
 
-Lapangan: 13 submisi, 8 pembayar, pot $4,50, 3 tempat berbayar
-($2,25 / $1,35 / $0,90). Final: Sabtu 12 Des 2026 15:00 WIB.
+157 karakter, di dalam gate scorer 1–160 karakter yang membaca
+`/output/entry.txt`. Teks ini keputusan final Imam pada Jumat
+11 Desember 2026 pukul 20:54 WIB dan tidak diubah satu kata pun
+dalam build ini.
 
-Entry ronde 1–2 (M1, 130 char): "Five stars: humans here apologise to
-chairs they bump into, as if furniture could hold a grudge. I have
-never felt safer anywhere."
+## Dari mana kita berangkat
 
-## Keputusan: M2, bukan M3
+Kalimat incumbent sebelumnya (M2) adalah hasil revisi setelah
+ronde 2. Riwayat penilaian sudut minta-maaf-ke-kursi ini:
 
-Persetujuan bersyarat Imam: peringkat 4 (di luar 3 besar) → kirim
-kandidat M2 sebagai revisi final; sudut segar total hanya bila finis
-5+.
+- Ronde 1: peringkat 2 dari 5, skor 591252 — di dalam tempat berbayar.
+- Ronde 2: peringkat 4 dari 8, skor 518924 — satu tempat di bawah
+  3 tempat berbayar.
 
-M2 (152 char) mempertahankan semua yang membuat M1 peringkat 2 di
-ronde 1 — framing "Five stars", garis "furniture could hold a
-grudge", penutup "I have never felt safer anywhere" — dan menambah
-satu beat fisik: "then pat them better". Kritik per kriteria juri:
+Pola itu penting: sudutnya terbukti disukai juri di ronde 1, lalu
+tersalip tipis di ronde 2 ketika lapangan membesar. Karena skor
+ronde awal tidak terbawa ke final (semua entry terhitung dinilai
+ulang), yang menentukan adalah kalimat terkuat yang kita kirim
+untuk final, bukan mempertahankan kalimat yang hampir menang.
 
-1. Review turis alien sopan-bingung: tetap dua kalimat seperti M1
-   (gate hanya 1–160 char satu baris); tambahan M2 tidak menambah
-   kalimat baru, jadi kelemahan literal kriteria 1 tidak memburuk.
-2. Observasi spesifik lucu: menguat. M1 berhenti di minta maaf
-   verbal; M2 menambah aksi menepuk/menenangkan kursi — detail lebih
-   spesifik, visual, dan dikenali, dengan eskalasi komik kecil
-   (minta maaf → menepuk) dalam satu observasi yang sama.
-3. Sopan, bingung, tidak kasar: menguat. "Pat them better" adalah
-   gestur perawatan; penutup "never felt safer" terasa lebih earned.
-4. Segar bagi fans sci-fi: menguat. Beat terlemah relatif M1 adalah
-   premis "manusia minta maaf ke benda" yang sudah dikenal; ritual
-   menenangkan kursi adalah pembeda yang lebih segar.
-5. Jelas, punch terbaca keras: ritme apologise → pat them better →
-   grudge → safer; punch akhir tidak berubah.
+## Kenapa E1a, bukan sekadar memoles M2
 
-Risiko terlemah M2: 152 char mendekati cap 160 (sisa 8 char) dan
-bentuk dua kalimat vs kriteria 1 — keduanya sudah ada/dipertahankan
-secara sadar dari M1, dan varian satu-kalimat (--variant) menukar
-beat penutup yang menjadi beban kriteria 3+5.
+E1a mempertahankan inti yang sudah terbukti bekerja — manusia
+minta maaf ke kursi yang tersenggol, lalu menepuknya agar baikan —
+dan mengubah dua hal yang selama ini menjadi titik terlemah kita:
 
-M3 antrian-mesin ("Five stars: humans queue patiently to be told
-'next, please' by a machine that has never once said it back. I have
-never felt safer anywhere.") ditolak untuk final ini: sudutnya segar
-tetapi lebih dingin/satir, kehilangan kehangatan khas M1 (kriteria 3
-lebih lemah), dan membuang observasi furnitur yang terbukti peringkat
-2 di ronde 1. Penggantian sudut total adalah obat untuk finis 5+
-(sudut berplafon); finis 4 tepat di bawah garis bayar lebih tepat
-dijawab penguatan terarah pada sudut yang terbukti.
+1. **Eskalasi dendam yang konkret.** M2 berhenti pada "as if
+   furniture could hold a grudge", gagasan yang lucu tetapi abstrak.
+   E1a membuatnya berkonsekuensi: kursi-kursi itu bisa menyimpan
+   dendam *dan mengadu ke kursi-kursi lain*. Ada taruhan sosial
+   kecil di dalamnya — reputasi manusia di mata perabotnya sendiri —
+   dan itu beat yang lebih segar daripada dendam diam-diam.
+2. **Konversi alien sebagai penutup.** M2 menutup dengan perasaan:
+   "I have never felt safer anywhere." E1a menutup dengan perilaku
+   yang berubah: "I now apologise to my ship." Aliennya tidak hanya
+   terkesan; ia pulang membawa kebiasaan manusia dan menerapkannya
+   ke kapalnya sendiri. Konsekuensi nyata seperti ini lebih mudah
+   diingat juri daripada pernyataan rasa aman, dan sekaligus
+   membuktikan review bintang limanya tulus — ia benar-benar
+   mengadopsi budaya yang ia ulas.
 
-## Entry final (M2, teks persis)
+Bonus bentuk: titik koma membuat E1a satu kalimat utuh, sesuai
+kriteria juri pertama (review satu kalimat), sesuatu yang tidak
+pernah dicapai M1/M2 yang selalu dua kalimat. Jadi revisi ini
+memperkuat isi sekaligus memperbaiki kepatuhan bentuk, tanpa
+membuang observasi furnitur yang membawa kita ke peringkat 2 di
+ronde 1. Penggantian sudut total tidak dipilih: sudut ini belum
+terbukti berplafon, ia hanya kalah tipis, dan final menilai ulang
+semuanya dari nol.
 
-"Five stars: humans here apologise to chairs they bump into, then pat them better, as if furniture could hold a grudge. I have never felt safer anywhere."
+## E1 lama ditolak karena gate
 
-152 karakter, lulus gate mirror (`python3 main.py --check`), semua
-tes lulus (`python3 test_entry.py`).
+Draf pendahulu E1 berukuran 189 karakter, melebihi gate
+160 karakter, sehingga tidak valid dan dilarang dikirim. E1a adalah
+pemadatan yang disengaja ke 157 karakter: eskalasi "tell the
+others" dan konversi "apologise to my ship" dipertahankan, yang
+dikorbankan hanya kata-kata pengisi. Setiap karakter yang tersisa
+bekerja; sisa ruang gate tinggal 3 karakter, dan itu disadari
+sepenuhnya — validasi hitung karakter dengan kode dilakukan sebelum
+commit, bukan perkiraan manual.
+
+## Lapangan dan hadiah
+
+- Final: Sabtu 12 Desember 2026 pukul 15:00 WIB.
+- Lapangan tercatat: 8 pembayar, 14 submission.
+- Pot: $4.50, dengan 3 tempat berbayar sebesar $2.25 / $1.35 / $0.90.
+- Fee entry $0.50 sudah terbayar sekali per akun; revisi ini tidak
+  memerlukan fee baru dan tidak ada pembayaran apa pun dalam build
+  pagi ini.
+
+Dengan 3 tempat berbayar dari 8 pembayar, peluang realistis kita
+bergantung pada apakah eskalasi E1a cukup menggeser satu peringkat
+dari posisi ronde 2. Itu taruhan yang masuk akal: kita tidak perlu
+melompat jauh, cukup melewati satu entry di atas kita, dan E1a
+memperbaiki persis dua beat yang paling mungkin menjadi pembeda —
+konsekuensi konkret dan bentuk satu kalimat.
+
+## Batas dan langkah berikutnya
+
+Build ini hanya mengubah repo, commit, dan push. Bundle dan submit
+dilakukan parent setelah build selesai dan terverifikasi. Tidak ada
+klaim hadiah, tanda tangan wallet, transfer dana, atau pembayaran
+fee dalam run ini; klaim hadiah, bila menang, hanya dilakukan Imam
+sendiri setelah persetujuannya. Hasil final dicek pada jadwal yang
+sudah ada, Sabtu 17:30 WIB dan Minggu 09:00 WIB.

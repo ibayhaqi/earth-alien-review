@@ -10,19 +10,20 @@ make.fun bounty: [Earth, Reviewed by a Polite Alien](https://make.fun/bounty/u-b
 harness gate path; gate = UTF-8 text of 1–160 characters, not whitespace only),
 with self-checks that fail loudly if the sentence ever breaks the gate.
 
-## Chosen sentence (M2, final revision, 152 chars)
+## Chosen sentence (E1a, final revision, 157 chars)
 
-> Five stars: humans here apologise to chairs they bump into, then pat them better, as if furniture could hold a grudge. I have never felt safer anywhere.
+> Five stars: humans apologise to chairs they bump into, then pat them better, as if chairs could hold grudges and tell the others; I now apologise to my ship.
 
-M2 replaces M1 for the final (Sat 12 Dec 2026 15:00 WIB). M1 finished
-round 2 in 4th of 8 (score 518924; round 1: 2nd of 5, 591252), one
-place below the 3 paid places, behind @hazel-harbor-63 (733446),
-@lufiaq (685639), and @hamsyh (566480). M2 keeps everything that made
-M1 competitive — the "Five stars" frame, the furniture-grudge line,
-and the closing payoff — and adds one physical beat, "then pat them
-better": the alien now reports humans soothing the chair, not just
-apologising to it. That strengthens the specific-observation and
-freshness criteria (see critique below) without adding a sentence.
+E1a replaces M2 for the final (Sat 12 Dec 2026 15:00 WIB), per
+Imam's final decision on 11 Dec 2026 20:54 WIB. The chair-apology
+angle finished round 1 in 2nd of 5 (591252) and round 2 in 4th of 8
+(518924), one place below the 3 paid places. E1a keeps the proven
+core — apologising to the bumped chair, then patting it better —
+and escalates it: chairs might hold grudges and tell the other
+chairs, and the alien has been converted, now apologising to its
+own ship. The semicolon also makes it a single sentence. The
+longer E1 draft (189 chars) was rejected for breaking the
+160-char gate. See `docs/maturasi-final.md` for the full critique.
 
 ## Previous entry (M1, rounds 1–2, 130 chars, replaced by M2)
 
